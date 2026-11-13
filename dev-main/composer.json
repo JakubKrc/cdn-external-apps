@@ -7,14 +7,16 @@
 	    },
 		{
 			"type": "vcs",
-			"url":	"https://github.com/120195875/mibarnas/hubleto-app"
+			"url":	"https://github.com/181551301/wai-blue/hubleto-einvoice"
 		},
 		{
 			"type": "vcs",
-			"url":	"https://github.com/120195875/mibarnas/hubleto-training-suite"
+			"url":	"https://github.com/181551301/wai-blue/hubleto-vehicle-log"
 		}
 	],
 	"require": {
-		"rindo789/hubleto-worksheet-boards": "dev-main"
+		"rindo789/hubleto-worksheet-boards": "dev-main",
+		"wai-blue/hubleto-einvoice": "dev-main",
+		"wai-blue/hubleto-vehicle-log": "dev-main"
 	}
 }
